@@ -1,4 +1,4 @@
 #Cyber Security
 
 Information
--Waranya Chaweewan (Palmy)
+- Waranya Chaweewan (Palmy)
